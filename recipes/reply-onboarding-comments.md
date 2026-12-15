@@ -340,7 +340,7 @@ The Skool internal API, the cookies+WAF+buildId rotation, and the structured-err
 - Battle-tested in production on a production Skool community
 
 *New to Skool? [Launch your community here](https://www.skool.com/signup?ref=114150f098fc40ba9b365fa78be01a63) — 14-day free trial.*
-*Need an n8n instance? [Get started free](https://n8n.partnerlinks.io/wpqwwllhiznx) — the workflow tool we use throughout these recipes.*
+*Need an n8n instance? [Get started free](https://n8n.partnerlinks.io/a5noxz62h0vk) — the workflow tool we use throughout these recipes.*
 
 <script type="application/ld+json">
 {

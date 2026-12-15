@@ -251,7 +251,7 @@ The returned `cookies` string is valid for ~3.5 days. After that, re-run `auth:l
 - Battle-tested in production
 
 *No Skool community yet? [Launch one in 10 minutes](https://www.skool.com/signup?ref=114150f098fc40ba9b365fa78be01a63) — 14-day free trial.*
-*Need an n8n instance? [Get started free](https://n8n.partnerlinks.io/wpqwwllhiznx) — the workflow tool we use throughout these recipes.*
+*Need an n8n instance? [Get started free](https://n8n.partnerlinks.io/a5noxz62h0vk) — the workflow tool we use throughout these recipes.*
 
 <script type="application/ld+json">
 {
