@@ -90,4 +90,4 @@ See [Skool Scraper — why not to build one](../automation/skool-scraper.md). Sh
 [**→ Open the Skool All-in-One API actor on Apify**](https://apify.com/cristiantala/skool-all-in-one-api?utm_source=skool-api-docs&utm_medium=hub&utm_campaign=integrations&fpr=cristian) — pay-per-event (~$1.50/mo typical).
 
 *No Skool community yet? [Launch one in 10 minutes](https://www.skool.com/signup?ref=114150f098fc40ba9b365fa78be01a63) — 14-day free trial.*
-*Need an n8n instance? [Get started free](https://n8n.partnerlinks.io/wpqwwllhiznx) — the workflow tool we use throughout these recipes.*
+*Need an n8n instance? [Get started free](https://n8n.partnerlinks.io/a5noxz62h0vk) — the workflow tool we use throughout these recipes.*
